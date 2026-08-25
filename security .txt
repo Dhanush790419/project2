@@ -1,0 +1,4 @@
+beetroot (bot)beta vulgaris
+carrot (bot)daucus carota
+onion (bot)allium scepa
+garlic (bot)allium sativum
